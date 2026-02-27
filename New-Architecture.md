@@ -8,4 +8,6 @@ Currently (February 26) my Homelab (apokata) consists of two separate networks i
 
 ### Old Architecture (Problems)
 
-The main problem is the lack of support for VLAN tagging with my current router (FRITZ!Box). One of my LXCs is a self-hosted runner to manage my whole infrastrucutre with automatic deployment and configuration with OpenTofu and Ansible. The restricted access inside this network is configured with complex firewall rules to add security and isolation only at layer 3.
+The main problem is the lack of support for VLAN tagging with my current router (FRITZ!Box). One of my LXCs is a self-hosted runner to manage my whole infrastrucutre with automatic deployment and configuration with OpenTofu and Ansible. The restricted access inside this network is configured on every managable host with complex firewall rules to add security and isolation only at layer 3.
+
+Further my WiFi isn't split into multiple logical areas. I use Shelly webservers and other IoT Devices that have directly access to the whole network. 
