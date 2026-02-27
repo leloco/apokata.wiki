@@ -8,6 +8,32 @@ Currently (February 26) my Homelab (apokata) consists of two separate networks i
 
 ### Old Architecture (Problems)
 
-The main problem is the lack of support for VLAN tagging with my current router (FRITZ!Box). One of my LXCs is a self-hosted runner to manage my whole infrastrucutre with automatic deployment and configuration with OpenTofu and Ansible. The restricted access inside this network is configured on every managable host with complex firewall rules to add security and isolation only at layer 3.
+1. The main problem is the lack of support for VLAN tagging with my current router (FRITZ!Box). One of my LXCs is a self-hosted runner to manage my whole infrastrucutre with automatic deployment and configuration with OpenTofu and Ansible. The restricted access inside this network is configured on every managable host with complex firewall rules to add security and isolation only at layer 3.
 
-Further my WiFi isn't split into multiple logical areas. I use Shelly webservers and other IoT Devices that have directly access to the whole network. 
+2. It worth to mention that the self-hosted runner is a LXC and inside runs a docker daemon to run each runner instance in isolation. With that the configuration with UFW is more complex due to docker.
+
+3. Further my WiFi isn't split into multiple logical areas. I use Shelly webservers and other IoT Devices that have directly access to the whole network. 
+
+4. I'm planning to run a N-node K3S cluster that would greatly benefit from VLAN tagging.
+
+
+Due to this reasons a central but dedicated firewall is needed. With this need of managing the infrastructure more professionaly, new hardware is neccessary.
+
+## New Architecture 
+
+<img width="744" height="636" alt="image" src="https://github.com/user-attachments/assets/84ffdb71-77ea-4df8-a37b-ff007ac6d139" />
+
+This diagram is WIP. 
+
+### Managed Switches 
+
+For supporting VLAN tagging I'm planning to buy three managed switches.
+
+### The use of the FRITZ!Box
+
+The FRITZ!Box will only function as the window to the world (modem) and will handle VOIP communication. 
+
+### The firewall (OPNSense)
+
+OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate. But from a cost perspective their are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G) and has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
+This physical Dual-LAN setup enables better security, full bandwith and simplier troubleshooting.
