@@ -54,6 +54,10 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 - [ ] Initial connection: Connect LAN 1 from FRITZ!Box with WAN Port from `brainstorm`, Connect LAN PORT from `brainstorm` with `ironhide`
 - [ ] OPNSense settings: Disable `Block private network` and `block bogon networks` in `Interfaces -> WAN`
 
+#### Checks 
 
+- [ ] `https://10.0.20.1` (OPNSense) works from `ironhide`
+- [ ] `https://192.168.13.1` (FRITZ!Box) works from `ironhide`
+- [ ] `google.com` (Internet) works from `ironhide`
 - [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
 
