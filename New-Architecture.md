@@ -35,9 +35,17 @@ The FRITZ!Box will only function as the window to the world (modem) and will han
 
 ### The firewall (OPNSense)
 
-OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate. But from a cost perspective their are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G) and has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
+DHCP, VLANs and firewall rules.
+
+OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate. But from a cost perspective there are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G. The PC has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
 This physical Dual-LAN setup enables better security, full bandwith and simplier troubleshooting.
 
 ### WiFi with Unifi AP
 
 A Unifi AP AC Lite that supports VLAN tagging will spread different SSID's to separate the WiFi in isolated sections.
+
+
+## Roadmap (Overview)
+
+1. - [ ] Install dual LAN PCIe card into `brainstorm`
+2. 
