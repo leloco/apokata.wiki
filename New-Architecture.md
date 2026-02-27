@@ -31,9 +31,13 @@ For supporting VLAN tagging I'm planning to buy three managed switches.
 
 ### The use of the FRITZ!Box
 
-The FRITZ!Box will only function as the window to the world (modem) and will handle VOIP communication. 
+The FRITZ!Box will only function as the window to the world (modem) and will handle VOIP communication. **No WiFi.**
 
 ### The firewall (OPNSense)
 
 OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate. But from a cost perspective their are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G) and has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
 This physical Dual-LAN setup enables better security, full bandwith and simplier troubleshooting.
+
+### WiFi with Unifi AP
+
+A Unifi AP AC Lite that supports VLAN tagging will spread different SSID's to separate the WiFi in isolated sections.
