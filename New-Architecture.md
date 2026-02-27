@@ -29,7 +29,7 @@ This diagram is WIP.
 
 For supporting VLAN tagging I'm planning to buy three managed switches.
 
-### The use of the FRITZ!Box
+### The usage of the FRITZ!Box
 
 The FRITZ!Box will only function as the window to the world (modem) and will handle VOIP communication. **No WiFi.**
 
@@ -72,6 +72,8 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 
 Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 
+### Phase 2 (Switches)
 
-
+- [ ] Configure each switch 'offline' with `ironhide`. Change Management IP to `10.0.20.2`, '10.0.20.3`, `10.0.20.4`
+- [ ] Create VLANs in switch menu
 
