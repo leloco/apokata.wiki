@@ -61,13 +61,15 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 - [ ] `google.com` (Internet) works from `ironhide`
 - [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
 
-### Phase 1 (first VLAN)
+### Phase 1 (VLANs)
 
 - [ ] Create VLAN with Tag 10, Parent: LAN-Port, Description: 'PRIVATE' `Interfaces -> Other Types -> VLAN`
 - [ ] Allocate interface under `Interfaces -> Assignments` 
 - [ ] Configuration: Description, Privat; IPv4 Type: `Static IPv4` with Address `10.0.10.1/24`
 - [ ] `Firewall -> Rules -> PRIVATE`; Action: Pass, Protocol: any, Source: PRIVATE net, Destination any
 - [ ] `Services -> DHCPv4 -> PRIVATE`: Enable DHCP Range from `10.0.10.100 - 10.0.10.199`
-- [ ] 
+- [ ] Configure DNS Server to `192.168.13.249` (temporarely)
+
+Repeat for VLAN20,
 
 
