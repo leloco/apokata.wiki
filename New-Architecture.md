@@ -47,9 +47,13 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 
 ## Roadmap (Overview)
 
-1. - [ ] Install dual LAN PCIe card and OPNSense into `brainstorm` (WAN=PCIe, LAN=Onboard with 10.0.20.1/24, DHCP activated)
-2. - [ ] Connect FRITZ!Box LAN 1 to PCIe WAN port of `brainstorm`
-3. - [ ] Initial configuration: Connect `ironhide` to LAN port of `brainstorm` and configure first access rule 
-4. - [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
-5. - [ ] Create all VLANs directly in the OPNSense UI (with IPs)
-6. - [ ] Install all switches and configure tagged and untagged ports (main switch first)
+### Phase 0
+
+- [ ] Hardware configuration: Add dual LAN PCIe card on the Fujitsu device (from now on `brainstorm`)
+- [ ] Software configuration: Install OPNSense on `brainstorm` (WAN=PCIe, LAN=Onboard with 10.0.20.1/24, DHCP activated)
+- [ ] Initial connection: Connect LAN 1 from FRITZ!Box with WAN Port from `brainstorm`, Connect LAN PORT from `brainstorm` with `ironhide`
+- [ ] OPNSense settings: Disable `Block private network` and `block bogon networks` in `Interfaces -> WAN`
+
+
+- [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
+
