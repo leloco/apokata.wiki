@@ -84,3 +84,12 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 
 - [ ] Connect the rest of the switches 
 
+### Phase 3 (IaC)
+
+- [ ] Create API-Key in OPNSense `System -> Access -> Users` for OpenTofu
+- [ ] Manually rewrite the VLAN10 definition 
+
+- [ ] Change `shadow` IPv4 and IPv6 
+- [ ] Unplug `shadow` from FRITZ!Box and connect it to the dedicated port on `brainstorm` for PVID20 and untagged
+- [ ] Define static IP in OPNSense for `shadow`
+
