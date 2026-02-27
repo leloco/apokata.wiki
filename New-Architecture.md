@@ -42,10 +42,14 @@ This physical Dual-LAN setup enables better security, full bandwith and simplier
 
 ### WiFi with Unifi AP
 
-A Unifi AP AC Lite that supports VLAN tagging will spread different SSID's to separate the WiFi in isolated sections.
+A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to separate the WiFi in isolated sections.
 
 
 ## Roadmap (Overview)
 
-1. - [ ] Install dual LAN PCIe card into `brainstorm`
-2. 
+1. - [ ] Install dual LAN PCIe card and OPNSense into `brainstorm` (WAN=PCIe, LAN=Onboard with 10.0.20.1/24, DHCP activated)
+2. - [ ] Connect FRITZ!Box LAN 1 to PCIe WAN port of `brainstorm`
+3. - [ ] Initial configuration: Connect `ironhide` to LAN port of `brainstorm` and configure first access rule 
+4. - [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
+5. - [ ] Create all VLANs directly in the OPNSense UI (with IPs)
+6. - [ ] Install all switches and configure tagged and untagged ports (main switch first)
