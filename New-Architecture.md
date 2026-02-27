@@ -70,6 +70,6 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 - [ ] `Services -> DHCPv4 -> PRIVATE`: Enable DHCP Range from `10.0.10.100 - 10.0.10.199`
 - [ ] Configure DNS Server to `192.168.13.249` (temporarely)
 
-Repeat for VLAN20,
+Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 30, 40
 
 
