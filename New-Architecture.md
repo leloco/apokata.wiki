@@ -75,5 +75,6 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 ### Phase 2 (Switches)
 
 - [ ] Configure each switch 'offline' with `ironhide`. Change Management IP to `10.0.20.2`, '10.0.20.3`, `10.0.20.4`
-- [ ] Create VLANs in switch menu
+- [ ] Create VLANs in switch menu und define trunk or access for each port
+- [ ] Put all switches together and connect LAN port from `brainstorm` with main switch
 
