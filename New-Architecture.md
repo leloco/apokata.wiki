@@ -59,7 +59,7 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 - [ ] `https://10.0.20.1` (OPNSense) works from `ironhide`
 - [ ] `https://192.168.13.1` (FRITZ!Box) works from `ironhide`
 - [ ] `google.com` (Internet) works from `ironhide`
-- [ ] Set `brainstorm` as Exposed Host on FRITZ!Box 
+- [ ] Set `brainstorm` as Exposed Host on FRITZ!Box (for IPv4 and IPv6)
 
 ### Phase 1 (VLANs)
 
@@ -74,8 +74,9 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 
 ### Phase 2 (Switches)
 
+- [ ] Activate STP (Spanning Tree Protocol)
 - [ ] Configure each switch 'offline' with `ironhide`. Change Management IP to `10.0.20.2`, `10.0.20.3`, `10.0.20.4` with default gateway `10.0.20.1`
-- [ ] Create VLANs in switch menu und define trunk or access for each port
+- [ ] Create VLANs in switch menu und define trunk or access for each port (VLAN1 -> VLAN20)
 - [ ] Connect LAN port from `brainstorm` with main switch
 
 #### Checks 
@@ -86,10 +87,11 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 
 ### Phase 3 (IaC)
 
+- [ ] `System -> Configuration -> Backups` 
 - [ ] Create API-Key in OPNSense `System -> Access -> Users` for OpenTofu
-- [ ] Manually rewrite the VLAN10 definition 
+- [ ] Manually rewrite the VLAN20 definition (use Aliases for hosts)
 
-- [ ] Change `shadow` IPv4 and IPv6 
+- [ ] Change `shadow` IPv4 and IPv6 directly on host
 - [ ] Unplug `shadow` from FRITZ!Box and connect it to the dedicated port on `brainstorm` for PVID20 and untagged
 - [ ] Define static IP in OPNSense for `shadow`
 
