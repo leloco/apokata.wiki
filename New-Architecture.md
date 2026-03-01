@@ -75,7 +75,7 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, ...
 ### Phase 2 (Switches)
 
 - [ ] Activate STP (Spanning Tree Protocol)
-- [ ] Configure each switch 'offline' with `ironhide`. Change Management IP to `10.0.20.2`, `10.0.20.3`, `10.0.20.4` with default gateway `10.0.20.1`
+- [ ] Configure each switch 'offline' with `ironhide`. Change Management IP to `10.0.20.200`, `10.0.20.201`, `10.0.20.202` with default gateway `10.0.20.1`
 - [ ] Create VLANs in switch menu und define trunk or access for each port (VLAN1 -> VLAN20)
 - [ ] Connect LAN port from `brainstorm` with main switch
 
