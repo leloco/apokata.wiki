@@ -2,7 +2,7 @@
 
 ### Old Architecture (Overview)
 
-Currently (February 26) my Homelab (apokata) consists of two separate networks in Germany. One of the networks contains only a Proxmox Backup Server. The main network is structured in the following way:
+Currently (February 26) my Homelab (apokata) consists of two separate networks in two separate locations. One of the networks consists only of a Proxmox Backup Server. The main network on the other hand is structured in the following way:
 
 <img width="1074" height="685" alt="image" src="https://github.com/user-attachments/assets/a200b46d-d9c7-459a-8305-76a6ac38d824" />
 
@@ -10,7 +10,7 @@ Currently (February 26) my Homelab (apokata) consists of two separate networks i
 
 1. The main problem is the lack of support for VLAN tagging with my current router (FRITZ!Box). One of my LXCs is a self-hosted runner to manage my whole infrastrucutre with automatic deployment and configuration with OpenTofu and Ansible. The restricted access inside this network is configured on every managable host with complex firewall rules to add security and isolation only at layer 3.
 
-2. It worth to mention that the self-hosted runner is a LXC and inside runs a docker daemon to run each runner instance in isolation. With that the configuration with UFW is more complex due to docker.
+2. It worth to mention that the self-hosted runner is a LXC and inside runs a docker daemon to run each runner instance in isolation. This kind of runner architecture with docker doens't play well with UFW.
 
 3. Further my WiFi isn't split into multiple logical areas. I use Shelly webservers and other IoT Devices that have directly access to the whole network. 
 
@@ -27,17 +27,17 @@ This diagram is WIP.
 
 ### Managed Switches 
 
-For supporting VLAN tagging I'm planning to buy three managed switches.
+For supporting VLAN tagging I'm planning to replace three desktop switches with managed switches.
 
 ### The usage of the FRITZ!Box
 
-The FRITZ!Box will only function as the window to the world (modem) and will handle VOIP communication. **No WiFi.**
+The FRITZ!Box will only function as modem and will handle VOIP communication. **No WiFi.**
 
 ### The firewall (OPNSense)
 
 DHCP, VLANs and firewall rules.
 
-OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate. But from a cost perspective there are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G. The PC has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
+OPNSense will be installed on specific hardware. There are preconfigured servers with PFSense like netgate etc. But from a cost perspective there are better solutions. I deciced to buy a Fujitsu Futro S940 thin Client which is extensible with another NIC ([Intel i226-V 2.5G. The PC has a really low power usage (Idle 4-6 Watt, Peak 15-20 Watt).
 This physical Dual-LAN setup enables better security, full bandwith and simplier troubleshooting.
 
 ### WiFi with Unifi AP
