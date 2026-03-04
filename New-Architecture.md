@@ -21,7 +21,7 @@ Due to this reasons a central but dedicated firewall is needed. With this need o
 
 ## New Architecture 
 
-<img width="744" height="636" alt="image" src="https://github.com/user-attachments/assets/84ffdb71-77ea-4df8-a37b-ff007ac6d139" />
+<img width="888" height="740" alt="image" src="https://github.com/user-attachments/assets/8ee38f67-e028-46c6-9a1e-3181531e9527" />
 
 This diagram is WIP. 
 
