@@ -48,10 +48,10 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 
 ### Phase 0
 
-- [ ] Hardware configuration: Add dual LAN PCIe card on the Fujitsu device (from now on `brainstorm`)
-- [ ] Software configuration: Install OPNSense on `brainstorm` (WAN=PCIe, LAN=Onboard with 10.0.20.1/24, DHCP activated)
-- [ ] Initial connection: Connect LAN 1 from FRITZ!Box with WAN Port from `brainstorm`, Connect LAN PORT from `brainstorm` with `ironhide`
-- [ ] OPNSense settings: Disable `Block private network` and `block bogon networks` in `Interfaces -> WAN`
+- [x] Hardware configuration: Add dual LAN PCIe card on the Fujitsu device (from now on `brainstorm`)
+- [x] Software configuration: Install OPNSense on `brainstorm` (WAN=PCIe, LAN=Onboard with 10.0.20.1/24, DHCP activated)
+- [x] Initial connection: Connect LAN 1 from FRITZ!Box with WAN Port from `brainstorm`, Connect LAN PORT from `brainstorm` with `ironhide`
+- [x] OPNSense settings: Disable `Block private network` and `block bogon networks` in `Interfaces -> WAN`
 
 #### Checks 
 
@@ -73,9 +73,9 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, 40...
 
 ### Phase 2 (Switches)
 
-- [ ] Configure each switch 'offline' with `ironhide`: Create new username+password; Create VLANs set tagged/untagged ports and configure PVID for untagged ports.
-- [ ] Change Management IP to `10.0.20.200`, `10.0.20.201`, `10.0.20.202` with default gateway `10.0.20.1` (VLAN20)
-- [ ] Create VLANs in switch menu und define trunk or access for each port (VLAN1 -> VLAN20)
+- [x] Configure each switch 'offline' with `ironhide`: Create new username+password; Create VLANs set tagged/untagged ports and configure PVID for untagged ports.
+- [x] Change Management IP to `10.0.20.200`, `10.0.20.201`, `10.0.20.202` with default gateway `10.0.20.1` (VLAN20)
+- [x] Create VLANs in switch menu and define trunk or access for each port
 - [ ] Connect LAN port from `brainstorm` with main switch
 
 #### Checks 
