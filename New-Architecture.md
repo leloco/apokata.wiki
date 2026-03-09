@@ -21,7 +21,7 @@ Due to this reasons a central but dedicated firewall is needed. With this need o
 
 ## New Architecture 
 
-<img width="926" height="784" alt="image" src="https://github.com/user-attachments/assets/b1fbfa63-2d48-43d8-99ad-99e529742540" />
+<img width="754" height="658" alt="image" src="https://github.com/user-attachments/assets/428fce2d-fdd5-40cf-86cf-393779e22610" />
 This diagram is WIP. 
 
 ### Managed Switches 
@@ -76,12 +76,12 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, 40...
 - [x] Configure each switch 'offline' with `ironhide`: Create new username+password; Create VLANs set tagged/untagged ports and configure PVID for untagged ports.
 - [x] Change Management IP to `10.0.20.200`, `10.0.20.201`, `10.0.20.202` with default gateway `10.0.20.1` (VLAN20)
 - [x] Create VLANs in switch menu and define trunk or access for each port
-- [ ] Connect LAN port from `brainstorm` with main switch
+- [X] Connect LAN port from `brainstorm` with main switch
 
 #### Checks 
 
-- [ ] `ironhide` on defined port with PVID 10 is online (Internet works)
-- [ ] Management Interfaces are accessible from `ironhide` due to OPNSense rules
+- [x] `ironhide` on defined port with PVID 10 is online (Internet works)
+- [x] Management Interfaces are accessible from `ironhide` due to OPNSense rules
 
 ### Phase 3 (IaC)
 
