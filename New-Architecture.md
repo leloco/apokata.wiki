@@ -55,19 +55,19 @@ A Unifi AP AC Lite that supports VLAN tagging will send different SSID's out to 
 
 #### Checks 
 
-- [ ] `https://10.0.20.1` (OPNSense) works from `ironhide`
-- [ ] `https://192.168.13.1` (FRITZ!Box) works from `ironhide`
-- [ ] `google.com` (Internet) works from `ironhide`
-- [ ] Set `brainstorm` as Exposed Host on FRITZ!Box (for IPv4 and IPv6)
+- [x] `https://10.0.20.1` (OPNSense) works from `ironhide`
+- [x] `https://192.168.13.1` (FRITZ!Box) works from `ironhide`
+- [x] `google.com` (Internet) works from `ironhide`
+- [x] Set `brainstorm` as Exposed Host on FRITZ!Box (for IPv4 and IPv6)
 
 ### Phase 1 (VLANs)
 
-- [ ] Create VLAN with Tag 10, Parent: LAN-Port, Description: 'Trusted' `Interfaces -> Other Types -> VLAN`
-- [ ] Allocate interface under `Interfaces -> Assignments` 
-- [ ] Configuration: Description, Privat; IPv4 Type: `Static IPv4` with Address `10.0.10.1/24`
-- [ ] `Firewall -> Rules -> Trusted`; Action: Pass, Protocol: any, Source: Trusted net, Destination any
-- [ ] `Services -> DHCPv4 -> Trusted`: Enable DHCP Range from `10.0.10.100 - 10.0.10.199`
-- [ ] Configure DNS Server to `192.168.13.249` (temporarely)
+- [x] Create VLAN with Tag 10, Parent: LAN-Port, Description: 'Trusted' `Interfaces -> Other Types -> VLAN`
+- [x] Allocate interface under `Interfaces -> Assignments` 
+- [x] Configuration: Description, Privat; IPv4 Type: `Static IPv4` with Address `10.0.10.1/24`
+- [x] `Firewall -> Rules -> Trusted`; Action: Pass, Protocol: any, Source: Trusted net, Destination any
+- [x] `Services -> DHCPv4 -> Trusted`: Enable DHCP Range from `10.0.10.100 - 10.0.10.199`
+- [x] Configure DNS Server to `192.168.13.249` (temporarely)
 
 Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, 40...
 
