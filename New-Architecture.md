@@ -83,7 +83,13 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, 40...
 - [x] `ironhide` on defined port with PVID 10 is online (Internet works)
 - [x] Management Interfaces are accessible from `ironhide` due to OPNSense rules
 
-### Phase 3 (IaC)
+### Phase 3 (ClickOps)
+- [ ] Migrate ninja to new architecture
+- [ ] Migrate shadow to new architecture
+- [ ] Reconfigure shadow with playbooks
+- [ ] Update all DNS servers on OPNSense back to new virtual IP
+
+### Phase 4 (IaC)
 
 - [ ] `System -> Configuration -> Backups` 
 - [ ] Create API-Key in OPNSense `System -> Access -> Users` for OpenTofu
