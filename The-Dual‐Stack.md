@@ -1,7 +1,3 @@
-# The Dual-Stack
-
-
-
 Every host in my homelab uses the Dual-Stack. 
 
 
