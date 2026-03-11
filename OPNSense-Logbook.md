@@ -12,4 +12,5 @@ The following steps are changes that were made on the OPNSense instance via Clic
 - Created PASS Rule for every interface to talk to anyone (inlcuding VLANs)
 - Unbound: Added Private Domains `x3dh.de` in unbound advanced to deactivate DNS Rebind for them
 - Unbound: Checked Register DHCP Static Mappings
+- Unbound: Overrides for *.x3dh.de for IPv4 and IPv6 of proxy1
 - Dual Stack Implementation for every interface: https://github.com/leloco/apokata/wiki/The-Dual%E2%80%90Stack
