@@ -21,8 +21,7 @@ Due to this reasons a central but dedicated firewall is needed. With this need o
 
 ## New Architecture 
 
-<img width="754" height="658" alt="image" src="https://github.com/user-attachments/assets/428fce2d-fdd5-40cf-86cf-393779e22610" />
-This diagram is WIP. 
+<img width="746" height="636" alt="image" src="https://github.com/user-attachments/assets/8bd29daa-e469-4c16-ac95-0ab7fcbd808f" />
 
 ### Managed Switches 
 
