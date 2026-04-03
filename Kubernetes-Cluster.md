@@ -1,9 +1,14 @@
-I am planning to integrate a Kubernetes Cluster to my homelab.
+## Motivation
 
-## Requirements 
+## Design Decisions 
 
-## Decisions 
-
-- 3 Control Plane Nodes 
+I'll start with:
+- 1 Control Plane Node 
 - 2 Worker Nodes 
 - VLAN Lab
+- Talos OS
+
+## First Apps
+
+- XMPP-Server
+- XMPP-Gateway
