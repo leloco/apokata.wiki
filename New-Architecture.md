@@ -89,15 +89,13 @@ Repeat for VLAN with Tag 20 (10.0.20.1/24), 21, 22, 30, 40...
 
 ### Phase 4 (IaC and CaC)
 
-- [ ] New migration branch: Migrate VMs / LXCs, update inventory.ini, Reconfigure shadow with playbooks, new virtualIP
-- [ ] Update all DNS servers on OPNSense back to new virtual IP
+- [x] New migration branch: Migrate VMs / LXCs, update inventory.ini, Reconfigure shadow with playbooks, new virtualIP
+- [x] Update all DNS servers on OPNSense back to new virtual IP
 
-- [ ] `System -> Configuration -> Backups` 
-- [ ] Validate OPNSense Log-Book entries (manual configuration steps that need to be automated)
-- [ ] Create API-Key in OPNSense `System -> Access -> Users` for OpenTofu
-- [ ] Manually rewrite the VLAN20 definition (use Aliases for hosts)
+- [x] `System -> Configuration -> Backups` 
+- [x] Change `shadow` IPv4 and IPv6 directly on host
+- [x] Unplug `shadow` from FRITZ!Box and connect it to the dedicated port on `brainstorm` for PVID20 and untagged
+- [x] Define static IP in OPNSense for `shadow`
 
-- [ ] Change `shadow` IPv4 and IPv6 directly on host
-- [ ] Unplug `shadow` from FRITZ!Box and connect it to the dedicated port on `brainstorm` for PVID20 and untagged
-- [ ] Define static IP in OPNSense for `shadow`
+Done! 🥳
 
